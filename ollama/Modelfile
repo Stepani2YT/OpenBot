@@ -1,0 +1,10 @@
+# Local model used by OpenBot.
+#
+#   ollama pull qwen3:8b
+#   ollama create openbot-qwen3 -f ollama/Modelfile
+#
+# 16k context leaves room for the system prompt, tool schemas and history
+# while staying inside 8 GB of VRAM on a mid-range GPU.
+FROM qwen3:8b
+PARAMETER num_ctx 16384
+PARAMETER temperature 0.6

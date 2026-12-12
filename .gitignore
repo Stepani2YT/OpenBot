@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/
+workspace/
+tgbot_token.txt
+dist/
+build/
+ollama/models/
